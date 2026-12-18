@@ -1,0 +1,11 @@
+@nsobid-B424BE150A8E7D78701CBE7A439D9EBF
+# Coins Never Decrease - Super Mario Odyssey 1.4.1
+# Spending coins and dying cost nothing (GameDataFunction::subCoin subtracts 0).
+# Built by smo-recomp-cheats/tools/build_cheats.py
+
+@flag offset_shift 0x100
+
+@enabled
+// {GameDataFunction::subCoin}+0x4
+004D4F44 E1031F2A
+@stop

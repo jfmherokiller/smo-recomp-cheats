@@ -1,0 +1,8 @@
+work-*/
+testroot/
+__pycache__/
+*.pyc
+# never commit game files
+*.nso
+*.bin
+main

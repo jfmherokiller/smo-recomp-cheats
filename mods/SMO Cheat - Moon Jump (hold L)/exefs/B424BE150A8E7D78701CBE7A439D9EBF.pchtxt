@@ -1,0 +1,26 @@
+@nsobid-B424BE150A8E7D78701CBE7A439D9EBF
+# Moon Jump (hold L) - Super Mario Odyssey 1.4.1
+# Hold L to rise (vertical speed 20.0). Runs at the start of PlayerActorHakoniwa::movement every frame.
+# Built by smo-recomp-cheats/tools/build_cheats.py
+
+@flag offset_shift 0x100
+
+@enabled
+// {PlayerActorHakoniwa::movement}+0x38
+003C06E8 42C50394
+// {cave}
+004B1BF0 FD7BBEA9
+004B1BF4 FD030091
+004B1BF8 E00B00F9
+004B1BFC 00008012
+004B1C00 F47C0494
+004B1C04 C0000036
+004B1C08 E00313AA
+004B1C0C 08008052
+004B1C10 0834A872
+004B1C14 0001271E
+004B1C18 1ACE0694
+004B1C1C E00B40F9
+004B1C20 FD7BC2A8
+004B1C24 73C2FB17
+@stop

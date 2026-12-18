@@ -1,0 +1,11 @@
+@nsobid-B424BE150A8E7D78701CBE7A439D9EBF
+# Max Coins - Super Mario Odyssey 1.4.1
+# Any coin change (picking one up, spending) sets your coins to 9999.
+# Built by smo-recomp-cheats/tools/build_cheats.py
+
+@flag offset_shift 0x100
+
+@enabled
+// {GameDataFile::addCoin}+0x4
+004CC1C4 E8E18452
+@stop

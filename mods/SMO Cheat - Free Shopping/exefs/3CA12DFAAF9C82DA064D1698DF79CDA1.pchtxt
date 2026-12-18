@@ -1,0 +1,15 @@
+@nsobid-3CA12DFAAF9C82DA064D1698DF79CDA1
+# Free Shopping - Super Mario Odyssey 1.0.0
+# Every Crazy Cap item costs 0 gold or regional coins, and the shop lets you buy it with any balance. The moon-count gate on post-game items stays.
+# Built by smo-recomp-cheats/tools/build_cheats.py
+
+@flag offset_shift 0x100
+
+@enabled
+// {ShopStateInShop::exeBuy}+0x144
+00318B80 F6031F2A
+// {ShopInfo::isEnableBuyItem}+0xCC
+00209554 FF03006B
+// {ShopInfo::isEnableBuyItem}+0x188
+00209610 FF03006B
+@stop
